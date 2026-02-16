@@ -1,0 +1,10 @@
+{
+	"id": "obsidian-n8n",
+	"name": "n8n Workflow Manager",
+	"version": "0.1.0",
+	"minAppVersion": "1.5.0",
+	"description": "Manage n8n workflows from Obsidian — bidirectional sync, embedded canvas, and AI-assisted editing",
+	"author": "Etienne Lescot",
+	"authorUrl": "https://github.com/EtienneLescot",
+	"isDesktopOnly": true
+}
